@@ -1,0 +1,49 @@
+2026-04-24 00:57:46,401 [INFO] vk_edu_bot: Бот инициализирован
+2026-04-24 00:57:46,401 [INFO] vk_edu_bot: Запуск Long Poll...
+2026-04-24 01:00:55,912 [INFO] vk_edu_bot: Бот инициализирован
+2026-04-24 01:00:55,913 [INFO] vk_edu_bot: Запуск Long Poll...
+2026-04-24 01:05:53,188 [INFO] vk_edu_bot: Бот инициализирован
+2026-04-24 01:05:53,189 [INFO] vk_edu_bot: Запуск Long Poll...
+2026-04-24 01:07:07,834 [INFO] vk_edu_bot: Скачан файл: ОСИН (LED - SKX).pdf (204760 байт) от user_id=1111666552
+2026-04-24 01:07:07,837 [ERROR] vk_edu_bot.extractor: Ошибка извлечения текста из ОСИН (LED - SKX).pdf: Установите pypdf: pip install pypdf
+Traceback (most recent call last):
+  File "/home/pinguin/moduleD/file_extractor.py", line 57, in _extract_pdf
+    from pypdf import PdfReader
+ModuleNotFoundError: No module named 'pypdf'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/pinguin/moduleD/file_extractor.py", line 35, in extract_text_from_file
+    text = extractor(file_bytes, filename)
+  File "/home/pinguin/moduleD/file_extractor.py", line 59, in _extract_pdf
+    raise ImportError("Установите pypdf: pip install pypdf")
+ImportError: Установите pypdf: pip install pypdf
+2026-04-24 01:07:07,842 [ERROR] vk_edu_bot: Ошибка обработки файла от user_id=1111666552: Установите pypdf: pip install pypdf
+Traceback (most recent call last):
+  File "/home/pinguin/moduleD/file_extractor.py", line 57, in _extract_pdf
+    from pypdf import PdfReader
+ModuleNotFoundError: No module named 'pypdf'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/pinguin/moduleD/bot.py", line 141, in handle_message
+    extracted_text = extract_text_from_file(file_bytes, filename)
+  File "/home/pinguin/moduleD/file_extractor.py", line 35, in extract_text_from_file
+    text = extractor(file_bytes, filename)
+  File "/home/pinguin/moduleD/file_extractor.py", line 59, in _extract_pdf
+    raise ImportError("Установите pypdf: pip install pypdf")
+ImportError: Установите pypdf: pip install pypdf
+2026-04-24 01:08:17,685 [INFO] vk_edu_bot: Бот инициализирован
+2026-04-24 01:08:17,686 [INFO] vk_edu_bot: Запуск Long Poll...
+2026-04-24 01:09:06,541 [INFO] vk_edu_bot: Скачан файл: 07-Программа-проведения.docx (91667 байт) от user_id=1111666552
+2026-04-24 01:09:06,723 [INFO] vk_edu_bot: Извлечено 3843 символов из 07-Программа-проведения.docx
+2026-04-24 01:09:06,724 [INFO] vk_edu_bot.api: → POST assessment: https://your-api.com/assessment
+2026-04-24 01:09:06,729 [INFO] vk_edu_bot.api: → POST materials: https://your-api.com/materials
+2026-04-24 01:09:06,730 [INFO] vk_edu_bot.api: → POST difficulty: https://your-api.com/difficulty
+2026-04-24 01:09:06,731 [INFO] vk_edu_bot.api: → POST time: https://your-api.com/time
+2026-04-24 01:09:07,407 [ERROR] vk_edu_bot.api: Эндпоинт assessment вернул ошибку: Нет соединения с эндпоинтом «assessment» (https://your-api.com/assessment): Cannot connect to host your-api.com:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'your-api.com'. (_ssl.c:1032)")]
+2026-04-24 01:09:07,407 [ERROR] vk_edu_bot.api: Эндпоинт materials вернул ошибку: Нет соединения с эндпоинтом «materials» (https://your-api.com/materials): Cannot connect to host your-api.com:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'your-api.com'. (_ssl.c:1032)")]
+2026-04-24 01:09:07,407 [ERROR] vk_edu_bot.api: Эндпоинт difficulty вернул ошибку: Нет соединения с эндпоинтом «difficulty» (https://your-api.com/difficulty): Cannot connect to host your-api.com:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'your-api.com'. (_ssl.c:1032)")]
+2026-04-24 01:09:07,407 [ERROR] vk_edu_bot.api: Эндпоинт time вернул ошибку: Нет соединения с эндпоинтом «time» (https://your-api.com/time): Cannot connect to host your-api.com:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'your-api.com'. (_ssl.c:1032)")]
